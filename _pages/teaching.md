@@ -17,7 +17,7 @@ neural networks and biological systems. Below, there are some research works I h
 
 ## Interests
 
--  AI Interpretability, Safe Intelligence, Natural Language Processing, Pattern Recognition, Computational Biology, Graphs Algorithms.
+-  AI Interpretability, Safe Intelligence, LLMs, Pattern Recognition, Computational Biology, Graphs Algorithms.
 
 ## Research Works
 
