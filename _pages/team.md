@@ -12,7 +12,10 @@ author_profile: true
 <!-- ## Current -->
 ## Université Côte d’Azur
 
--  MSc in Data Science and Artificial Intelligence (Ongoing from 2024).
+-  MSc in Data Science and Artificial Intelligence (Ongoing from 2025)
+  <span style="font-style: italic; font-size: 0.9em;">Research Topic: Investigating the Hidden Representation of Looped Transformer</span> \
+  <span style="font-style: italic; font-size: 0.9em;">M2 Track: Medical AI</span> 
+
 
 ## American International Univeristy- Bangladesh
 

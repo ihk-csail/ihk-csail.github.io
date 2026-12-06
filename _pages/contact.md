@@ -7,14 +7,14 @@ author_profile: true
 
 {% include base_path %}
 
-### Address:
+<!-- ### Address:
 
 Université Côte d'Azur\
 1645 Rte des Lucioles\
-06902 Valbonne
+06902 Valbonne -->
 
-### Phone:
-+33 (0) 7 510 195 61
+<!-- ### Phone:
++33 (0) 7 510 195 61 -->
 
 ### Email:
 ihk.csail@gmail.com

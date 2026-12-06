@@ -8,13 +8,18 @@ author_profile: true
 
 {% include base_path %}
 
-Most recently, I was part of the development of a Retrieval-Augmented Generation (RAG) system at Mycophyto under the supervision of [Audrey Lami Martinot](https://www.linkedin.com/in/audrey-lamy-martinot/?locale=en_US). This work focused on integrating structured data extraction with Large Language Models (LLMs) to retrieve domain-specific knowledge on arbuscular mycorrhizal fungi. Previously, during my undergraduate studies, I completed my thesis on NLP under the supervision of Prof. [Md Kishor Morol](https://www.linkedin.com/in/kishormorol/). I also participated in a computer vision project titled Fire Detection From Images and Videos Using YOLOv5, where we proposed an enhanced model with Prof. [Md Shakhawat Hossain](https://iub.ac.bd/academics/departments/cse/faculty-and-staff/shakhawat). Besides, I have also worked on graph algorithms with Prof. Dr. [Md Manzurul Hasan](https://www.aiub.edu/faculty-list/faculty-profile#manzurul@aiub.edu), contributing to the solution of an antimagic labeling problem. 
+Understanding how intelligence and complex representations emerge within deep learning models, particularly Transformers, motivates my
+research. My work focuses on mechanistic interpretability and the geometry of hidden representations. Through my specialization in AI for
+Health, Ialsoseektoextendtheseinterpretabilitymethodstocomputationalbiologyandneuroscience,bridgingtheunderstandingofartificial
+neural networks and biological systems. Below, there are some research works I have conducted so far.
+
+<!-- Most recently, I was part of the development of a Retrieval-Augmented Generation (RAG) system at Mycophyto under the supervision of [Audrey Lami Martinot](https://www.linkedin.com/in/audrey-lamy-martinot/?locale=en_US). This work focused on integrating structured data extraction with Large Language Models (LLMs) to retrieve domain-specific knowledge on arbuscular mycorrhizal fungi. Previously, during my undergraduate studies, I completed my thesis on NLP under the supervision of Prof. [Md Kishor Morol](https://www.linkedin.com/in/kishormorol/). I also participated in a computer vision project titled Fire Detection From Images and Videos Using YOLOv5, where we proposed an enhanced model with Prof. [Md Shakhawat Hossain](https://iub.ac.bd/academics/departments/cse/faculty-and-staff/shakhawat). Besides, I have also worked on graph algorithms with Prof. Dr. [Md Manzurul Hasan](https://www.aiub.edu/faculty-list/faculty-profile#manzurul@aiub.edu), contributing to the solution of an antimagic labeling problem.  -->
 
 ## Interests
 
--  AI Interpretability, Pattern Recognition, Computational Biology, Natural Language Processing, Graphs Algorithms.
+-  AI Interpretability, Safe Intelligence, Natural Language Processing, Pattern Recognition, Computational Biology, Graphs Algorithms.
 
-## Projects and Articles
+## Research Works
 
 - <em>Optimizing Agricultural Research:A RAG-based Approach to MycorrhizalFungi Information</em> Université Côte d'Azur, 2025. Usman Altaf Muhammad, Md Imtiaz Habib, Hoang Tuan. Advisor: Audrey Lamy Martinot. [Link](https://github.com/ihk-csail/Case-Study-An-Agentic-RAG/tree/main)
 - <em>Automated Attendance Generation Using ML and DLApproach</em> Université Côte d'Azur, 2025. Instructor: Prof. Michel Riveill and Diane Lingrand. [Link](https://github.com/ihk-csail/Automated-Attendance-Generation-Using-ML-DL-Approach.git)
