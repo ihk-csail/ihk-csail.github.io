@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-- - [Curriculum Vitae](/assets/cv_md_imtiaz_habib.pdf)
+- Curriculum Vitae [English](/assets/CV_MD_IMTIAZ_HABIB.pdf)
 
 
 ## Awards
